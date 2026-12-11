@@ -13,12 +13,12 @@ class Glslint < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/johncarmack1984/glslint/releases/download/v0.8.2/glslint-aarch64-apple-darwin"
-      sha256 "5a1289b1a5205b8614b13bfcc98d29b068782ef377ee216c4d11d6640d4be9a3"
+      url "https://github.com/johncarmack1984/glslint/releases/download/v0.9.0/glslint-aarch64-apple-darwin"
+      sha256 "0bade4cf9bec7ab27dad6de80c77f916717ba0f95e04e7ac886b5ae2e615825b"
     end
     on_intel do
-      url "https://github.com/johncarmack1984/glslint/releases/download/v0.8.2/glslint-x86_64-apple-darwin"
-      sha256 "08bf213d947f0767b29ab437d430996e2a0ccdeb37cf647584a96a38cc1872d2"
+      url "https://github.com/johncarmack1984/glslint/releases/download/v0.9.0/glslint-x86_64-apple-darwin"
+      sha256 "0cdc3d2b0225f424ac2a1ef3609d1c55ea3316a1eb4ae6afc9ba1fabcc68f87c"
     end
   end
 
@@ -26,13 +26,13 @@ class Glslint < Formula
     on_arm do
       # No arm64 build for this OS: the x86_64 url only lets the
       # formula load here, and the arch requirement stops an install.
-      url "https://github.com/johncarmack1984/glslint/releases/download/v0.8.2/glslint-x86_64-unknown-linux-gnu"
-      sha256 "fc83bd87c6f1a37ee043c490258846e4efb8be0270bca34d48e052711b21c2b8"
+      url "https://github.com/johncarmack1984/glslint/releases/download/v0.9.0/glslint-x86_64-unknown-linux-gnu"
+      sha256 "a29a915442f9a778eae151d33e28294d9f50afb42354448ec0732d89652a4ae0"
       depends_on arch: :x86_64
     end
     on_intel do
-      url "https://github.com/johncarmack1984/glslint/releases/download/v0.8.2/glslint-x86_64-unknown-linux-gnu"
-      sha256 "fc83bd87c6f1a37ee043c490258846e4efb8be0270bca34d48e052711b21c2b8"
+      url "https://github.com/johncarmack1984/glslint/releases/download/v0.9.0/glslint-x86_64-unknown-linux-gnu"
+      sha256 "a29a915442f9a778eae151d33e28294d9f50afb42354448ec0732d89652a4ae0"
     end
   end
 
